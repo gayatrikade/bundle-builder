@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bundle Builder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="//cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Products Grid -->
+    <div class="products">
+      <div class="product" data-id="1" data-name="Tie-Dye Lounge Set" data-price="150">
+        <img src="Assest/Photos-20250805T083953Z-1-001//Photos/Product 1.jpg" alt="Product" />
+        <h4>Tie-Dye Lounge Set</h4>
+        <p>$150.00</p>
+        <button class="add-btn">Add to Bundle</button>
+      </div>
+
+      <div class="product" data-id="1" data-name="Sunburst Tracksuit" data-price="150">
+        <img src="Assest/Photos-20250805T083953Z-1-001/Photos/photo-1515886657613-9f3515b0c78f.jpg" alt="Product" />
+        <h3>Sunburst Tracksuit</h3>
+        <p>$150.00</p>
+        <button class="add-btn">Add to Bundle</button>
+      </div>
+
+      <div class="product" data-id="1" data-name="Retro Red Streetwear" data-price="150">
+        <img src="Assest/Photos-20250805T083953Z-1-001/Photos/photo-1529139574466-a303027c1d8b.jpg" alt="Product" />
+        <h3>Retro Red Streetwear</h3>
+        <p>$150.00</p>
+        <button class="add-btn">Add to Bundle</button>
+      </div>
+
+      <div class="product" data-id="1" data-name="Urban Sportwear Combo" data-price="150">
+        <img src="Assest/Photos-20250805T083953Z-1-001/Photos/photo-1588117260148-b47818741c74.jpg" alt="Product" />
+        <h3>Urban Sportwear Combo</h3>
+        <p>$150.00</p>
+        <button class="add-btn">Add to Bundle</button>
+      </div>
+
+      <div class="product" data-id="1" data-name="Oversized Knit & Coat" data-price="150">
+        <img src="Assest/Photos-20250805T083953Z-1-001/Photos/photo-1608748010899-18f300247112.jpg" alt="Product" />
+        <h3>Oversized Knit & Coat</h3>
+        <p>$150.00</p>
+        <button class="add-btn">Add to Bundle</button>
+      </div>
+
+      <div class="product" data-id="1" data-name="Chic Monochrome Biazer" data-price="150">
+        <img src="Assest/Photos-20250805T083953Z-1-001/Photos/photo-1632149877166-f75d49000351.jpg" alt="Product" />
+        <h3>Chic Monochrome Biazer</h3>
+        <p>$150.00</p>
+        <button class="add-btn">Add to Bundle</button>
+      </div>
+     
+    </div>
+
+    <!-- Sidebar -->
+    <div class="bundle-sidebar">
+  <h2>Create a Bundle</h2>
+  <p class="subtitle">Add at least 3 products and <span class="highlight">Save 30%</span>.</p>
+  <hr class="divider" />
+
+  <div class="selected-products">
+    <!-- Placeholder boxes (for selected products) -->
+    <div class="product-slot"></div>
+    <div class="product-slot"></div>
+    <div class="product-slot"></div>
+    <div class="product-slot"></div>
+    <div class="product-slot"></div>
+    <div class="product-slot"></div>
+  </div>
+
+  <div class="price-details">
+    <hr class="divider" />
+    <div class="price-row">
+      <span>Discount</span>
+      <span>-$0.00</span>
+    </div>
+    <hr class="divider" />
+    <div class="price-row total">
+      <span>Subtotal</span>
+      <span>$0.00</span>
+    </div>
+  </div>
+
+  <button class="proceed-btn" disabled>Add 3 Items to Proceed</button>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
